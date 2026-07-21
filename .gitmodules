@@ -1,0 +1,3 @@
+[submodule "scripts/utfbundle-src"]
+	path = scripts/utfbundle-src
+	url = https://github.com/jeffgriffin/utfbundle.git
